@@ -1,0 +1,1 @@
+savedcmd_/home/adlink/rpi4-kernel/reaction_game/Module.symvers :=  scripts/mod/modpost -M -m -a      -o /home/adlink/rpi4-kernel/reaction_game/Module.symvers -T /home/adlink/rpi4-kernel/reaction_game/modules.order -i Module.symvers -e 
